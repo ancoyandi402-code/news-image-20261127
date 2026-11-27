@@ -5,12 +5,11 @@
 [![reward](https://make.fun/badge/news-image-20261127/ancoyandi402-code/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 The World in One Day — 44 verified stories from Friday 27 November 2026 in a
-single 1024×1024 front page, designed to stay legible at 300px: a giant date
-masthead, a key-numbers strip (2 Italians killed in Kuwait, $96 Brent,
-800,000+ US homes without power, 31 killed in Cairo, 12,000 DR Congo Ebola
-cases, 7 days Earth above 2°C), three lead stories with big headlines and
-illustrations, a world map with pins, a numbered brief list, and a DATE CHECK
-box naming what was left out for purpose.
+single 1024×1024 front page, designed to stay legible at 300px: a giant date,
+a key-numbers strip, 13 drawn scenes (3 big leads + 10 small), a UTC timeline,
+region chips, a status tag on every story, a world map, and a DATE CHECK box.
+v2 restructures the v1 page to the top-10 pattern: Gaza replaces Brent as
+lead 3, and every story below the big 3 gets its own illustration.
 
 ## Run it
 

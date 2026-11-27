@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""News Image 27 November 2026 entrypoint.
+"""News Image 27 November 2026 entrypoint (v2).
 
 Standard library only. The approved front page is shipped in this
 repository as entry.png (1024x1024, rendered by the agent in the build
-session from 44 verified stories of Friday 27 November 2026). This
-program copies it to the grader's output directory and validates the
-copy: the SHA-256 of the copy must match the source, and the PNG IHDR
-must say 1024x1024.
+session from 44 verified stories of Friday 27 November 2026, restructured
+to the top-10 pattern: 13 drawn scenes, a UTC timeline strip, region
+chips, a status tag on every story, a sources line, and Gaza as lead 3).
+This program copies it to the grader's output directory and validates
+the copy: the SHA-256 of the copy must match the source, and the PNG
+IHDR must say 1024x1024.
 
 The grader runs entries in a fresh container with nothing installed
 (RULES.txt: "standard library only: nothing is installed before it
